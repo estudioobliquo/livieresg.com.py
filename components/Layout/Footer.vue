@@ -68,6 +68,24 @@
           </div>
           <div class="oficina">
             <address>
+              {{ $t(`footer.direction4`) }} <br> Asunción - Paraguay
+            </address>
+            <a
+              class="mapslink"
+              href="https://www.google.com/maps?q=-27.34261703491211,-55.85536575317383&z=17&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <p>
+                  {{ $t(`footer.directions`) }}- Google Maps
+                </p>
+                <SVGArrow />
+              </div>
+            </a>
+          </div>
+          <div class="oficina">
+            <address>
               {{ $t(`footer.direction2`) }}<br> Filadelfia - Paraguay
             </address>
             <a
