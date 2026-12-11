@@ -68,7 +68,7 @@
           </div>
           <div class="oficina">
             <address>
-              {{ $t(`footer.direction4`) }} <br> Asunción - Paraguay
+              {{ $t(`footer.direction4`) }} <br> Encarnación - Paraguay
             </address>
             <a
               class="mapslink"
